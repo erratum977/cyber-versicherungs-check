@@ -164,13 +164,13 @@
      "wert": "nicht_belegt",
      "einordnung": "keine Angabe in den Unterlagen",
      "grenze": null,
-     "fundstelle": null
+     "fundstelle": "keine im Bedingungswerk"
     },
     "hotline_24_7": {
-     "wert": "eingeschlossen",
-     "einordnung": "enthalten",
+     "wert": "nicht_belegt",
+     "einordnung": "keine Angabe in den Unterlagen",
      "grenze": null,
-     "fundstelle": null
+     "fundstelle": "keine im Bedingungswerk"
     }
    }
   },
@@ -530,7 +530,7 @@
    "id": "c2",
    "marke": "Markel Pro Cyber",
    "rechtstraeger": "Markel Insurance SE",
-   "tarifstand": "Antrag Version 2",
+   "tarifstand": "05/2025 (Version 2)",
    "online_antrag": true,
    "url": "https://cyber-versicherungs-check.de/tarife/markel-pro-cyber/",
    "merkmale": {
