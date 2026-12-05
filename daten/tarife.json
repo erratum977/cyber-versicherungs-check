@@ -91,7 +91,7 @@
    "marke": "AXA FirmenFlex Cyber",
    "rechtstraeger": "AXA Versicherung AG",
    "tarifstand": "09/2026",
-   "online_antrag": false,
+   "online_antrag": true,
    "url": "https://cyber-versicherungs-check.de/tarife/axa-firmenflex-cyber/",
    "merkmale": {
     "eigenschaden_forensik": {
@@ -161,16 +161,16 @@
      "fundstelle": "X S.3 Z.11 bis 18 Datenschutzverletzung"
     },
     "praevention_services": {
-     "wert": "nicht_belegt",
-     "einordnung": "keine Angabe in den Unterlagen",
+     "wert": "nicht_ausdruecklich_genannt",
+     "einordnung": "nicht ausdrücklich genannt",
      "grenze": null,
-     "fundstelle": "keine im Bedingungswerk"
+     "fundstelle": "X Teil B 2.2 (PDF S.33), nur Obliegenheit; 8com Academy nur Broschüre S.17"
     },
     "hotline_24_7": {
-     "wert": "nicht_belegt",
-     "einordnung": "keine Angabe in den Unterlagen",
+     "wert": "eingeschlossen",
+     "einordnung": "enthalten",
      "grenze": null,
-     "fundstelle": "keine im Bedingungswerk"
+     "fundstelle": "X S.3 Weitere Vertragsvereinbarungen Notfallmaßnahmen"
     }
    }
   },
@@ -249,16 +249,16 @@
      "fundstelle": "BA S. 9, Teil B Ziff. 2.1 a bis c"
     },
     "praevention_services": {
-     "wert": "ausdruecklich_genannt",
-     "einordnung": "ausdrücklich geregelt",
+     "wert": "nicht_ausdruecklich_genannt",
+     "einordnung": "nicht ausdrücklich genannt",
      "grenze": null,
-     "fundstelle": "BA S. 15, Teil D Ziff. 3.7"
+     "fundstelle": "AVB Cyber 04.25 Teil D Ziff. 3.7: nur Vermittlung kostenpflichtiger Maßnahmen eines Dienstleisters"
     },
     "hotline_24_7": {
-     "wert": "eingeschlossen",
-     "einordnung": "enthalten",
+     "wert": "nicht_ausdruecklich_genannt",
+     "einordnung": "nicht ausdrücklich genannt",
      "grenze": null,
-     "fundstelle": "BL S. 1 Badge 'Unsere Krisenhotline: 24 Std. / 7 Tage die Woche über Versicherer' (Seitenbild)"
+     "fundstelle": "BA S. 8, Teil B Ziff. 1.1; 24/7 nur LÜ BAS 8688 S.1"
     }
    }
   },
@@ -355,7 +355,7 @@
    "marke": "ERGO Cyber-Versicherung",
    "rechtstraeger": "ERGO Versicherung AG",
    "tarifstand": "10/2024",
-   "online_antrag": false,
+   "online_antrag": true,
    "url": "https://cyber-versicherungs-check.de/tarife/ergo-cyber-versicherung/",
    "merkmale": {
     "eigenschaden_forensik": {
@@ -468,7 +468,7 @@
      "wert": "baustein",
      "einordnung": "als Zusatzbaustein",
      "grenze": null,
-     "fundstelle": "Zusatz-Baustein B S.7 Z.11 bis 34 (Tagessatz, zeitlicher SB, Haftzeit)"
+     "fundstelle": "BDV B S.14 bis 15 (ersetzt AVB II.4); AVB II.4 S.11 bis 14"
     },
     "bu_dienstleister_technik": {
      "wert": "teilweise",
