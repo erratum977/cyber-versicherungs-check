@@ -1,0 +1,109 @@
+# Cyber-Versicherungs-Check
+
+> Eine Cyberversicherung lohnt sich meistens, wenn dein Betrieb an der IT hängt oder du Kundendaten hast. Was sie zahlt, was sie kostet und welche Tarife es gibt.
+
+Betreiber: ENV Versicherungsmakler UG (haftungsbeschränkt), Sebastian Steinhuber, Berlin, § 34d Abs. 1 GewO.
+
+## Inhalt
+- [Startseite](https://cyber-versicherungs-check.de/): Lohnt sich eine Cyberversicherung für mein Unternehmen?
+- [Vergleich](https://cyber-versicherungs-check.de/vergleich/): Leistungen der Cyber-Tarife nebeneinander, je Zelle mit Fundstelle und Tarifstand
+- [Leistungen](https://cyber-versicherungs-check.de/leistung/): 13 Leistungsmerkmale im Vergleich von 6 Tarifen: AXA FirmenFlex Cyber, Baloise Cyber-Police, Continentale KuBuS Cyber, ERGO Cyber-Versicherung, Hiscox CyberClear, Markel Pro Cyber.
+- [Kosten je Branche](https://cyber-versicherungs-check.de/branche/): Eine Cyberversicherung kostet je nach Branche und Tarif zwischen rund 260 € und 570 € im Jahr, gerechnet für 100.000 € Umsatz und 100.000 € Versicherungssumme.
+
+## Ratgeber
+- [IT-Sicherheit](https://cyber-versicherungs-check.de/it-sicherheit/): Alle sechs ausgewerteten Anträge fragen nach mindestens wöchentlicher Datensicherung und nach Vorfällen der letzten fünf Jahre, je nach Tarif auch nach Updates, Zugängen, Zahlungsfreigaben und Schulungen
+- [CyberRisikoCheck](https://cyber-versicherungs-check.de/cyberrisikocheck/): Der CyberRisikoCheck nach DIN SPEC 27076 ersetzt keine Cyberversicherung: Er zeigt Lücken in der IT, zahlt aber keinen Schaden
+- [Kosten](https://cyber-versicherungs-check.de/cyberversicherung-kosten/): Der Beitrag einer Cyberversicherung hängt bei allen sechs ausgewerteten Tarifen von Umsatz, Versicherungssumme, Selbstbehalt und Zahlweise ab, bei vier zusätzlich von der Branche; die Fragen zur IT-Sicherheit entscheiden über die Annahme
+- [Was sie zahlt](https://cyber-versicherungs-check.de/was-zahlt-eine-cyberversicherung/): Alle sechs ausgewerteten Cyber-Tarife zahlen Soforthilfe und IT-Forensik, Datenwiederherstellung, Benachrichtigung Betroffener, Krisenkommunikation und Ansprüche Dritter; Betriebsunterbrechung, Lösegeld und manipulierte Zahlungen regelt jeder Tarif anders
+- [Versicherungssumme](https://cyber-versicherungs-check.de/cyberversicherung-versicherungssumme/): Die Summe der Cyberversicherung sollte Ertragsausfall, Wiederherstellung, Benachrichtigung Betroffener und Ansprüche Dritter nach einem schweren Vorfall tragen; sie gilt je Fall und ist je Versicherungsjahr begrenzt
+- [Pflicht](https://cyber-versicherungs-check.de/cyberversicherung-pflicht/): Kein Gesetz schreibt Unternehmen in Deutschland allgemein eine Cyberversicherung vor; Pflicht sind Schutz und Meldung nach Art. 32 und 33 DSGVO und für betroffene Einrichtungen nach BSI-Gesetz, vertraglich kann ein Auftraggeber sie verlangen
+- [CEO-Fraud](https://cyber-versicherungs-check.de/cyberversicherung-ceo-fraud/): Bei CEO-Fraud zahlt die Cyberversicherung je nach Tarif: vier von sechs ausgewerteten Tarifen enthalten den Schutz, zwei nur als Baustein; mehrere zahlen nur nach einer Sicherheitsverletzung und nicht, wenn Inhaber oder Geschäftsführer getäuscht werden
+- [Cyber oder IT-Haftpflicht](https://cyber-versicherungs-check.de/cyberversicherung-oder-it-haftpflicht/): Die Cyberversicherung zahlt nach einem Cybervorfall bei dir, die IT-Haftpflicht für Fehler in deiner IT-Leistung bei Kunden; ohne IT-Leistungen reicht von diesen beiden meist die Cyberversicherung, IT-Dienstleister brauchen in der Regel beide
+- [Zahlen](https://cyber-versicherungs-check.de/cyberangriffe-zahlen/): 58 Prozent der befragten Unternehmen ab 10 Beschäftigten und 1 Million Euro Umsatz hatten laut Bitkom 2026 in zwölf Monaten einen Schaden durch Cyberangriffe; die Polizei zählte 2025 1.041 angezeigte Ransomware-Angriffe, rund 90 Prozent davon gegen kleine und mittlere Unternehmen
+- [Beratung finden](https://cyber-versicherungs-check.de/cyberversicherung-beratung/): Über drei Fragen: Nimmt der Versicherer deinen Betrieb an, was zahlt der Tarif mit welchen Grenzen, was kostet er bei gleichem Umfang; beraten können Versicherer, Vergleichsportal oder ein Versicherungsmakler wie ENV in Berlin, der diese Website betreibt
+
+## Tarife
+- [AXA FirmenFlex Cyber](https://cyber-versicherungs-check.de/tarife/axa-firmenflex-cyber/): AXA FirmenFlex Cyber (AXA Versicherung AG): Cyber-Leistungen mit Fundstelle, Tarifstand 09/2026
+- [Baloise Cyber-Police](https://cyber-versicherungs-check.de/tarife/baloise-cyber-police/): Baloise Cyber-Police (Baloise Sachversicherung AG Deutschland): Cyber-Leistungen mit Fundstelle, Tarifstand 04/2025
+- [Continentale KuBuS Cyber](https://cyber-versicherungs-check.de/tarife/continentale-kubus-cyber/): Continentale KuBuS Cyber (Continentale Sachversicherung AG): Cyber-Leistungen mit Fundstelle, Tarifstand 10/2025
+- [ERGO Cyber-Versicherung](https://cyber-versicherungs-check.de/tarife/ergo-cyber-versicherung/): ERGO Cyber-Versicherung (ERGO Versicherung AG): Cyber-Leistungen mit Fundstelle, Tarifstand 10/2024
+- [Hiscox CyberClear](https://cyber-versicherungs-check.de/tarife/hiscox-cyberclear/): Hiscox CyberClear (Hiscox SA): Cyber-Leistungen mit Fundstelle, Tarifstand 01/2026
+- [Markel Pro Cyber](https://cyber-versicherungs-check.de/tarife/markel-pro-cyber/): Markel Pro Cyber (Markel Insurance SE): Cyber-Leistungen mit Fundstelle, Tarifstand 05/2025 (Version 2)
+
+## Tarife paarweise
+- [AXA FirmenFlex Cyber und Baloise Cyber-Police](https://cyber-versicherungs-check.de/vergleich/axa-firmenflex-cyber-vs-baloise-cyber-police/): AXA FirmenFlex Cyber und Baloise Cyber-Police: 7 von 13 Merkmalen unterschiedlich
+- [AXA FirmenFlex Cyber und Continentale KuBuS Cyber](https://cyber-versicherungs-check.de/vergleich/axa-firmenflex-cyber-vs-continentale-kubus-cyber/): AXA FirmenFlex Cyber und Continentale KuBuS Cyber: 9 von 13 Merkmalen unterschiedlich
+- [AXA FirmenFlex Cyber und ERGO Cyber-Versicherung](https://cyber-versicherungs-check.de/vergleich/axa-firmenflex-cyber-vs-ergo-cyber-versicherung/): AXA FirmenFlex Cyber und ERGO Cyber-Versicherung: 9 von 13 Merkmalen unterschiedlich
+- [AXA FirmenFlex Cyber und Hiscox CyberClear](https://cyber-versicherungs-check.de/vergleich/axa-firmenflex-cyber-vs-hiscox-cyberclear/): AXA FirmenFlex Cyber und Hiscox CyberClear: 8 von 13 Merkmalen unterschiedlich
+- [AXA FirmenFlex Cyber und Markel Pro Cyber](https://cyber-versicherungs-check.de/vergleich/axa-firmenflex-cyber-vs-markel-pro-cyber/): AXA FirmenFlex Cyber und Markel Pro Cyber: 8 von 13 Merkmalen unterschiedlich
+- [Baloise Cyber-Police und Continentale KuBuS Cyber](https://cyber-versicherungs-check.de/vergleich/baloise-cyber-police-vs-continentale-kubus-cyber/): Baloise Cyber-Police und Continentale KuBuS Cyber: 6 von 13 Merkmalen unterschiedlich
+- [Baloise Cyber-Police und ERGO Cyber-Versicherung](https://cyber-versicherungs-check.de/vergleich/baloise-cyber-police-vs-ergo-cyber-versicherung/): Baloise Cyber-Police und ERGO Cyber-Versicherung: 3 von 13 Merkmalen unterschiedlich
+- [Baloise Cyber-Police und Hiscox CyberClear](https://cyber-versicherungs-check.de/vergleich/baloise-cyber-police-vs-hiscox-cyberclear/): Baloise Cyber-Police und Hiscox CyberClear: 7 von 13 Merkmalen unterschiedlich
+- [Baloise Cyber-Police und Markel Pro Cyber](https://cyber-versicherungs-check.de/vergleich/baloise-cyber-police-vs-markel-pro-cyber/): Baloise Cyber-Police und Markel Pro Cyber: 5 von 13 Merkmalen unterschiedlich
+- [Continentale KuBuS Cyber und ERGO Cyber-Versicherung](https://cyber-versicherungs-check.de/vergleich/continentale-kubus-cyber-vs-ergo-cyber-versicherung/): Continentale KuBuS Cyber und ERGO Cyber-Versicherung: 4 von 13 Merkmalen unterschiedlich
+- [Continentale KuBuS Cyber und Hiscox CyberClear](https://cyber-versicherungs-check.de/vergleich/continentale-kubus-cyber-vs-hiscox-cyberclear/): Continentale KuBuS Cyber und Hiscox CyberClear: 7 von 13 Merkmalen unterschiedlich
+- [Continentale KuBuS Cyber und Markel Pro Cyber](https://cyber-versicherungs-check.de/vergleich/continentale-kubus-cyber-vs-markel-pro-cyber/): Continentale KuBuS Cyber und Markel Pro Cyber: 7 von 13 Merkmalen unterschiedlich
+- [ERGO Cyber-Versicherung und Hiscox CyberClear](https://cyber-versicherungs-check.de/vergleich/ergo-cyber-versicherung-vs-hiscox-cyberclear/): ERGO Cyber-Versicherung und Hiscox CyberClear: 5 von 13 Merkmalen unterschiedlich
+- [ERGO Cyber-Versicherung und Markel Pro Cyber](https://cyber-versicherungs-check.de/vergleich/ergo-cyber-versicherung-vs-markel-pro-cyber/): ERGO Cyber-Versicherung und Markel Pro Cyber: 4 von 13 Merkmalen unterschiedlich
+- [Hiscox CyberClear und Markel Pro Cyber](https://cyber-versicherungs-check.de/vergleich/hiscox-cyberclear-vs-markel-pro-cyber/): Hiscox CyberClear und Markel Pro Cyber: 6 von 13 Merkmalen unterschiedlich
+
+## Leistungen
+- [Soforthilfe und IT-Forensik](https://cyber-versicherungs-check.de/leistung/soforthilfe-und-it-forensik/): Soforthilfe und IT-Forensik: 6 von 6: enthalten
+- [Wiederherstellung von Daten](https://cyber-versicherungs-check.de/leistung/wiederherstellung-von-daten/): Wiederherstellung von Daten: 6 von 6: enthalten
+- [Hardware-Sachschäden](https://cyber-versicherungs-check.de/leistung/hardware-sachschaeden/): Hardware-Sachschäden: 5 von 6: enthalten; 1 von 6: als Zusatzbaustein
+- [Betriebsunterbrechung nach Cyberangriff](https://cyber-versicherungs-check.de/leistung/betriebsunterbrechung-nach-cyberangriff/): Betriebsunterbrechung nach Cyberangriff: 4 von 6: enthalten; 2 von 6: als Zusatzbaustein
+- [Ausfall Cloud- oder IT-Dienstleister, technische Probleme](https://cyber-versicherungs-check.de/leistung/ausfall-cloud-oder-it-dienstleister-technische-probleme/): Ausfall Cloud- oder IT-Dienstleister, technische Probleme: 3 von 6: enthalten; 2 von 6: teilweise, je nach gewählten Bausteinen; 1 von 6: als Zusatzbaustein
+- [Cyber-Erpressung und Lösegeld](https://cyber-versicherungs-check.de/leistung/cyber-erpressung-und-loesegeld/): Cyber-Erpressung und Lösegeld: 5 von 6: enthalten; 1 von 6: als Zusatzbaustein
+- [Manipulierte Zahlungen, Fake President](https://cyber-versicherungs-check.de/leistung/manipulierte-zahlungen-fake-president/): Manipulierte Zahlungen, Fake President: 3 von 6: enthalten; 2 von 6: als Zusatzbaustein; 1 von 6: ausdrücklich geregelt
+- [Schäden durch eigene Mitarbeiter](https://cyber-versicherungs-check.de/leistung/schaeden-durch-eigene-mitarbeiter/): Schäden durch eigene Mitarbeiter: 3 von 6: nicht ausdrücklich genannt; 2 von 6: nicht wählbar; 1 von 6: enthalten
+- [Ansprüche Dritter nach Cybervorfall](https://cyber-versicherungs-check.de/leistung/ansprueche-dritter-nach-cybervorfall/): Ansprüche Dritter nach Cybervorfall: 6 von 6: enthalten
+- [Krisenkommunikation](https://cyber-versicherungs-check.de/leistung/krisenkommunikation/): Krisenkommunikation: 6 von 6: enthalten
+- [Benachrichtigung Betroffener](https://cyber-versicherungs-check.de/leistung/benachrichtigung-betroffener/): Benachrichtigung Betroffener: 6 von 6: enthalten
+- [Prävention und Schulung](https://cyber-versicherungs-check.de/leistung/praevention-und-schulung/): Prävention und Schulung: 2 von 6: als Zusatzbaustein; 2 von 6: enthalten; 2 von 6: nicht ausdrücklich genannt
+- [Notfall-Hotline rund um die Uhr](https://cyber-versicherungs-check.de/leistung/notfall-hotline-rund-um-die-uhr/): Notfall-Hotline rund um die Uhr: 3 von 6: nicht ausdrücklich genannt; 2 von 6: enthalten; 1 von 6: keine Angabe in den Unterlagen
+
+## Branchen
+- [Anwalts- oder Steuerkanzlei](https://cyber-versicherungs-check.de/branche/kanzlei/): Eine Cyberversicherung für Kanzleien kostet je nach Tarif zwischen rund 260 € und 520 € im Jahr, gerechnet für 100.000 € Umsatz und 100.000 € Versicherungssumme.
+- [Buchhaltung, Lohnbüro](https://cyber-versicherungs-check.de/branche/buchhaltung/): Eine Cyberversicherung für Buchhaltungsbüros kostet je nach Tarif zwischen rund 360 € und 460 € im Jahr, gerechnet für 100.000 € Umsatz und 100.000 € Versicherungssumme.
+- [Unternehmensberatung](https://cyber-versicherungs-check.de/branche/beratung/): Eine Cyberversicherung für Unternehmensberater kostet je nach Tarif zwischen rund 260 € und 520 € im Jahr, gerechnet für 100.000 € Umsatz und 100.000 € Versicherungssumme.
+- [Personalberatung](https://cyber-versicherungs-check.de/branche/personalberatung/): Eine Cyberversicherung für Personalberatungen kostet je nach Tarif zwischen rund 260 € und 460 € im Jahr, gerechnet für 100.000 € Umsatz und 100.000 € Versicherungssumme.
+- [Architekturbüro](https://cyber-versicherungs-check.de/branche/architekt/): Eine Cyberversicherung für Architekturbüros kostet je nach Tarif zwischen rund 360 € und 460 € im Jahr, gerechnet für 100.000 € Umsatz und 100.000 € Versicherungssumme.
+- [Ingenieur- oder Planungsbüro](https://cyber-versicherungs-check.de/branche/ingenieur/): Eine Cyberversicherung für Ingenieurbüros kostet je nach Tarif zwischen rund 260 € und 430 € im Jahr, gerechnet für 100.000 € Umsatz und 100.000 € Versicherungssumme.
+- [Werbe-, Marketing-, PR-Agentur](https://cyber-versicherungs-check.de/branche/agentur/): Eine Cyberversicherung für Agenturen kostet je nach Tarif zwischen rund 260 € und 470 € im Jahr, gerechnet für 100.000 € Umsatz und 100.000 € Versicherungssumme.
+- [Medien, Journalismus, Fotografie](https://cyber-versicherungs-check.de/branche/medien/): Eine Cyberversicherung für Medienbüros kostet je nach Tarif zwischen rund 260 € und 570 € im Jahr, gerechnet für 100.000 € Umsatz und 100.000 € Versicherungssumme.
+- [Verlag](https://cyber-versicherungs-check.de/branche/verlag/): Eine Cyberversicherung für Verlage kostet je nach Tarif zwischen rund 260 € und 460 € im Jahr, gerechnet für 100.000 € Umsatz und 100.000 € Versicherungssumme.
+- [Arzt- oder Zahnarztpraxis](https://cyber-versicherungs-check.de/branche/arztpraxis/): Eine Cyberversicherung für Arztpraxen kostet je nach Tarif zwischen rund 360 € und 520 € im Jahr, gerechnet für 100.000 € Umsatz und 100.000 € Versicherungssumme.
+- [Tierarztpraxis](https://cyber-versicherungs-check.de/branche/tierarzt/): Eine Cyberversicherung für Tierarztpraxen kostet je nach Tarif zwischen rund 360 € und 520 € im Jahr, gerechnet für 100.000 € Umsatz und 100.000 € Versicherungssumme.
+- [Therapie- oder Heilberufspraxis](https://cyber-versicherungs-check.de/branche/therapie/): Eine Cyberversicherung für Therapiepraxen kostet je nach Tarif zwischen rund 360 € und 520 € im Jahr, gerechnet für 100.000 € Umsatz und 100.000 € Versicherungssumme.
+- [Apotheke](https://cyber-versicherungs-check.de/branche/apotheke/): Eine Cyberversicherung für Apotheken kostet je nach Tarif zwischen rund 360 € und 520 € im Jahr, gerechnet für 100.000 € Umsatz und 100.000 € Versicherungssumme.
+- [Einzelhandel (Laden)](https://cyber-versicherungs-check.de/branche/einzelhandel/): Eine Cyberversicherung für den Einzelhandel kostet je nach Tarif zwischen rund 260 € und 460 € im Jahr, gerechnet für 100.000 € Umsatz und 100.000 € Versicherungssumme.
+- [Onlinehandel (Shop als Hauptgeschäft)](https://cyber-versicherungs-check.de/branche/onlinehandel/): Eine Cyberversicherung für Onlineshops kostet je nach Tarif zwischen rund 360 € und 520 € im Jahr, gerechnet für 100.000 € Umsatz und 100.000 € Versicherungssumme. Laut Antrag nicht versicherbar: Baloise Cyber-Police, Continentale KuBuS Cyber.
+- [Großhandel](https://cyber-versicherungs-check.de/branche/grosshandel/): Eine Cyberversicherung für den Großhandel kostet je nach Tarif zwischen rund 260 € und 460 € im Jahr, gerechnet für 100.000 € Umsatz und 100.000 € Versicherungssumme.
+- [Handwerk (nicht Bau)](https://cyber-versicherungs-check.de/branche/handwerk/): Eine Cyberversicherung für Handwerksbetriebe kostet je nach Tarif zwischen rund 260 € und 570 € im Jahr, gerechnet für 100.000 € Umsatz und 100.000 € Versicherungssumme.
+- [Bau, Ausbau, Bauträger](https://cyber-versicherungs-check.de/branche/bau/): Eine Cyberversicherung für Baubetriebe kostet je nach Tarif zwischen rund 260 € und 570 € im Jahr, gerechnet für 100.000 € Umsatz und 100.000 € Versicherungssumme.
+- [Produktion, Herstellung](https://cyber-versicherungs-check.de/branche/produktion/): Eine Cyberversicherung für Produktionsbetriebe kostet im Beispiel rund 360 € im Jahr, gerechnet für 100.000 € Umsatz und 100.000 € Versicherungssumme.
+- [Kfz-Werkstatt](https://cyber-versicherungs-check.de/branche/kfz-werkstatt/): Eine Cyberversicherung für Kfz-Werkstätten kostet je nach Tarif zwischen rund 260 € und 570 € im Jahr, gerechnet für 100.000 € Umsatz und 100.000 € Versicherungssumme.
+- [Fahrzeughandel](https://cyber-versicherungs-check.de/branche/kfz-handel/): Eine Cyberversicherung für Autohäuser kostet je nach Tarif zwischen rund 260 € und 570 € im Jahr, gerechnet für 100.000 € Umsatz und 100.000 € Versicherungssumme.
+- [Gastronomie, Restaurant, Café](https://cyber-versicherungs-check.de/branche/gastro/): Eine Cyberversicherung für Gastronomiebetriebe kostet je nach Tarif zwischen rund 260 € und 570 € im Jahr, gerechnet für 100.000 € Umsatz und 100.000 € Versicherungssumme.
+- [Hotel, Pension, Ferienwohnung](https://cyber-versicherungs-check.de/branche/beherbergung/): Eine Cyberversicherung für Hotels kostet je nach Tarif zwischen rund 260 € und 460 € im Jahr, gerechnet für 100.000 € Umsatz und 100.000 € Versicherungssumme.
+- [Hausverwaltung, Immobilien](https://cyber-versicherungs-check.de/branche/immobilien/): Eine Cyberversicherung für Hausverwaltungen kostet je nach Tarif zwischen rund 260 € und 460 € im Jahr, gerechnet für 100.000 € Umsatz und 100.000 € Versicherungssumme.
+- [Schule, Nachhilfe, Sport- und Yoga-Unterricht](https://cyber-versicherungs-check.de/branche/bildung/): Eine Cyberversicherung für Bildungsanbieter kostet je nach Tarif zwischen rund 260 € und 430 € im Jahr, gerechnet für 100.000 € Umsatz und 100.000 € Versicherungssumme.
+- [Coaching, Training, Seminare](https://cyber-versicherungs-check.de/branche/coaching/): Eine Cyberversicherung für Coaches kostet je nach Tarif zwischen rund 260 € und 420 € im Jahr, gerechnet für 100.000 € Umsatz und 100.000 € Versicherungssumme.
+- [Fitness, Sport, Freizeit](https://cyber-versicherungs-check.de/branche/fitness/): Eine Cyberversicherung für Fitnessstudios kostet je nach Tarif zwischen rund 260 € und 570 € im Jahr, gerechnet für 100.000 € Umsatz und 100.000 € Versicherungssumme.
+- [Verein, gemeinnützige Organisation](https://cyber-versicherungs-check.de/branche/verein/): Eine Cyberversicherung für Vereine kostet je nach Tarif zwischen rund 260 € und 430 € im Jahr, gerechnet für 100.000 € Umsatz und 100.000 € Versicherungssumme.
+- [Berufs- oder Wirtschaftsverband](https://cyber-versicherungs-check.de/branche/verband/): Eine Cyberversicherung für Verbände kostet je nach Tarif zwischen rund 260 € und 460 € im Jahr, gerechnet für 100.000 € Umsatz und 100.000 € Versicherungssumme.
+- [Reisebüro, Reiseveranstalter](https://cyber-versicherungs-check.de/branche/reise/): Eine Cyberversicherung für Reisebüros kostet je nach Tarif zwischen rund 260 € und 460 € im Jahr, gerechnet für 100.000 € Umsatz und 100.000 € Versicherungssumme.
+- [Eventagentur, Veranstaltungsorganisation](https://cyber-versicherungs-check.de/branche/event/): Eine Cyberversicherung für Eventagenturen kostet je nach Tarif zwischen rund 260 € und 470 € im Jahr, gerechnet für 100.000 € Umsatz und 100.000 € Versicherungssumme.
+- [Personaldienstleistung](https://cyber-versicherungs-check.de/branche/personal/): Eine Cyberversicherung für Personaldienstleister kostet je nach Tarif zwischen rund 260 € und 460 € im Jahr, gerechnet für 100.000 € Umsatz und 100.000 € Versicherungssumme.
+- [Versicherungsvermittlung](https://cyber-versicherungs-check.de/branche/finanzvermittlung/): Eine Cyberversicherung für Versicherungsvermittler kostet je nach Tarif zwischen rund 360 € und 430 € im Jahr, gerechnet für 100.000 € Umsatz und 100.000 € Versicherungssumme. Laut Antrag nicht versicherbar: Hiscox CyberClear.
+- [Finanz- oder Anlageberatung](https://cyber-versicherungs-check.de/branche/finanzberater/): Eine Cyberversicherung für Finanzberater kostet je nach Tarif zwischen rund 360 € und 520 € im Jahr, gerechnet für 100.000 € Umsatz und 100.000 € Versicherungssumme. Laut Antrag nicht versicherbar: Hiscox CyberClear.
+- [Logistik, Transport, Kurier](https://cyber-versicherungs-check.de/branche/logistik/): Eine Cyberversicherung für Logistikbetriebe kostet je nach Tarif zwischen rund 360 € und 570 € im Jahr, gerechnet für 100.000 € Umsatz und 100.000 € Versicherungssumme. Laut Antrag nicht versicherbar: Hiscox CyberClear.
+- [IT, Software, Hosting](https://cyber-versicherungs-check.de/branche/it-dienstleister/): Eine Cyberversicherung für IT-Dienstleister kostet je nach Tarif zwischen rund 260 € und 360 € im Jahr, gerechnet für 100.000 € Umsatz und 100.000 € Versicherungssumme. Laut Antrag nicht versicherbar: AXA FirmenFlex Cyber, Continentale KuBuS Cyber.
+
+## Über diese Seite
+- [Methodik](https://cyber-versicherungs-check.de/methodik/): Woher die Daten kommen, Tarifstände von 6 Tarifen
+- [Änderungen](https://cyber-versicherungs-check.de/aenderungen/): 3 Änderungen an Tarifen und Daten, zuletzt am 25.12.2026
+- [Makler](https://cyber-versicherungs-check.de/makler/): Sebastian Steinhuber, Versicherungsmakler nach § 34d Abs. 1 GewO, Berlin
+
+## Daten
+- [tarife.json](https://cyber-versicherungs-check.de/daten/tarife.json): Merkmale je Tarif mit Einordnung, Grenze, Fundstelle und Tarifstand
