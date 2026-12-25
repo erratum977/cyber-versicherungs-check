@@ -28,7 +28,7 @@ Betreiber: ENV Versicherungsmakler UG (haftungsbeschränkt), Sebastian Steinhube
 - [Continentale KuBuS Cyber](https://cyber-versicherungs-check.de/tarife/continentale-kubus-cyber/): Continentale KuBuS Cyber (Continentale Sachversicherung AG): Cyber-Leistungen mit Fundstelle, Tarifstand 10/2025
 - [ERGO Cyber-Versicherung](https://cyber-versicherungs-check.de/tarife/ergo-cyber-versicherung/): ERGO Cyber-Versicherung (ERGO Versicherung AG): Cyber-Leistungen mit Fundstelle, Tarifstand 10/2024
 - [Hiscox CyberClear](https://cyber-versicherungs-check.de/tarife/hiscox-cyberclear/): Hiscox CyberClear (Hiscox SA): Cyber-Leistungen mit Fundstelle, Tarifstand 01/2026
-- [Markel Pro Cyber](https://cyber-versicherungs-check.de/tarife/markel-pro-cyber/): Markel Pro Cyber (Markel Insurance SE): Cyber-Leistungen mit Fundstelle, Tarifstand 05/2025 (Version 2)
+- [Markel Pro Cyber](https://cyber-versicherungs-check.de/tarife/markel-pro-cyber/): Markel Pro Cyber (Markel Insurance SE): Cyber-Leistungen mit Fundstelle, Tarifstand Version 2.1
 
 ## Tarife paarweise
 - [AXA FirmenFlex Cyber und Baloise Cyber-Police](https://cyber-versicherungs-check.de/vergleich/axa-firmenflex-cyber-vs-baloise-cyber-police/): AXA FirmenFlex Cyber und Baloise Cyber-Police: 7 von 13 Merkmalen unterschiedlich
